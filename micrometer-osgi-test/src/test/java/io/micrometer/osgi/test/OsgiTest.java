@@ -49,6 +49,7 @@ class OsgiTest {
 
         CompositeMeterRegistry registry = Metrics.globalRegistry;
         assertThat(registry).isNotNull();
+        assertThat(1).isEqualTo(2);
     }
 
     @Test
